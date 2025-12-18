@@ -1,7 +1,7 @@
 # Privacy Policy – Engineers Application
 
-**Effective Date:** [Add Date]  
-**Company Name:** [Your Company Name, e.g., Mesklintech LLP]
+**Effective Date:** 18/12/2025
+**Company Name:** Mesklintech LLP
 
 Engineers Application (“we”, “our”, “us”) respects your privacy and is committed to protecting the personal information of users (“you”, “your”). This Privacy Policy explains how we collect, use, store, and protect your information when you use our mobile application.
 
@@ -125,10 +125,10 @@ We may update this Privacy Policy from time to time. Any changes will be posted 
 
 If you have any questions or concerns about this Privacy Policy, please contact us:
 
-- **Email:** [your-support-email@example.com]  
-- **Company:** [Your Company Name]  
-- **Website:** [Your Website URL]
+- **Email:** info@mesklintech.com  
+- **Company:** Mesklintech LLP  
+- **Website:** WWW.Mesklintech.com
 
 ---
 
-© [Year] [Your Company Name]. All rights reserved.
+© 2025 Mesklintech LLP. All rights reserved.
